@@ -452,7 +452,6 @@ closeX.addEventListener("click", closeAbout);
 let products = loadProducts();
 
 if (products) {
-    console.log("from storage", products.length);
     startApp();
 
 } else {
@@ -464,7 +463,6 @@ fetch(url)
         return response.json();
     })
     .then(function(data) {
-        console.log(data.products.length);
         saveProducts(data.products);
         products = data.products;
         startApp();
