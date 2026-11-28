@@ -76,11 +76,32 @@ header button {
     flex: 1;
 }
 
+#toolbar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: white;
+    padding: 10px 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 10px;
+}
+
 #filters label {
     display: block;
+    margin-bottom: 6px;
+    cursor: pointer;
 }
 #filters h3 {
     cursor: pointer;
+    font-size: 16px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 8px;
+    margin-bottom: 10px;
+}
+
+#filters h3::after {
+    content: " ▾";
 }
 
 #active-filters button {
@@ -92,11 +113,10 @@ header button {
 
 #clear-filters {
     background-color: gray;
-    margin-bottom: 15px;
+    margin-left: auto;
 }
-
-#sort-select {
-    margin-bottom: 10px;
+#clear-filters:hover {
+    background-color: #555;
 }
 
 input, select {
@@ -169,6 +189,17 @@ input, select {
     margin-top: 20px;
 }
 
+#product-tabs button {
+    background-color: white;
+    color: #1e293b;
+    padding: 8px 20px;
+    margin-right: 5px;
+}
+#product-tabs button:hover {
+    background-color: #648ce3;
+    color: white;
+}
+
 #cart-items div {
     display: flex;
     align-items: center;
@@ -197,6 +228,21 @@ input, select {
     padding: 10px 30px;
     font-size: 16px;
 }
+
+#cart-summary {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    max-width: 350px;
+    margin-top: 20px;
+}
+#cart-summary select {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
 
 #hero {
     background-color: #648ce3;
@@ -260,6 +306,11 @@ article p {
     color: black;
 }
 
+article button {
+    width: 100%;
+    padding: 8px;
+}
+
 button {
     background-color: #648ce3;
     color:  white;
@@ -307,5 +358,31 @@ dialog::backdrop {
 #close-x {
     float: right;
 }
+
+@media (max-width: 768px) {
+    #products, #featured {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    #browse-layout, #product-layout {
+    flex-direction: column;
+    }
+
+    #filters {
+    width: auto;
+    }
+ 
+    #product-image {
+    width: 100%;
+    }
+
+    header {
+    flex-direction: column;
+    gap: 10px;
+    }
+}
+
+
+
+
 
 

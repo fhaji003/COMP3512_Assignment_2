@@ -52,15 +52,18 @@
                 </aside>
 
                 <div id="results-area">
+                    <div id="toolbar">
+                        <label for="sort-select">Sort by:</label>
                     <select id="sort-select">
                         <option value="name">Product Name</option>
                         <option value="price">Price</option>
                         <option value="category">Category</option>
                     </select>
-
-                    <div id="active-filters"></div>
                     <button id="clear-filters">Clear All</button>
-                    <p id="no-results" class="hidden">No products match your filters</p>
+                </div>
+                
+                <div id="active-filters"></div>
+                <p id="no-results" class="hidden">No products match your filters</p>
 
                     <section id="products"></section>
                     </div>
@@ -121,6 +124,9 @@
                 <p id="cart-empty">Your cart is empty</p>
                 <div id="cart-items"></div>
 
+                <div id="cart-summary">
+                    <h3>Order Summary</h3>
+
                 <select id="shipping-type">
                     <option value="standard">Standard shipping</option>
                     <option value="express">Express shipping</option>
@@ -139,9 +145,9 @@
                 <p id="summary-total"></p>
 
                 <button id="checkout-btn">Checkout</button>
-
-            </section>
-        </main>
+            </div>
+    </section>
+</main>
         <footer>
             <a href="https://github.com/fhaji003/COMP3512_Assignment_2"> Github Repo </a>
             <p>Fawaz Haji</p>
